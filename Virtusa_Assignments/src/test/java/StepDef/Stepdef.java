@@ -15,7 +15,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
 import Pages.Demoguru99;
-import Pages.HomePage;
+import Pages.AmazonPage;
 import Pages.MoneyControlPage;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
@@ -27,7 +27,7 @@ import utils.SeleniumCommonMethods;
 
 public class Stepdef {
 	WebDriver driver;
-	HomePage hp = new HomePage();
+	AmazonPage hp = new AmazonPage();
 	Demoguru99 dg = new Demoguru99();
 	MoneyControlPage mc = new MoneyControlPage();
 	Properties prop = new ConfigReader().readProp();
